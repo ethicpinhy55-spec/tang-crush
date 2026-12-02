@@ -4,7 +4,7 @@ const CONFIG = {
     Mà sao em cứ đi nhầm đường
     Lạc vào tim anh lẻ loi
     Đằng sau chữ yêu đây là thương`,
-    btnIntro: 'hihi',
+    btnIntro: 'hihii',
     title: 'Phải chăng em đã yêu gòi đúng hem 😙',
     desc: 'Đồng ý làm bạn gái cụa anh nhé? ',
     btnYes: 'Em dồng ý <33',
